@@ -1,0 +1,19 @@
+/* Write your CSS here */
+.item-container {
+  height: 300px;
+  width: 300px;
+}
+.image {
+  height: 200px;
+  width: 300px;
+}
+.name {
+  color: #f8fafc;
+  font-size: 19px;
+  font-family: roboto;
+}
+.location {
+  color: #f8fafc;
+  font-size: 15px;
+  font-family: roboto;
+}

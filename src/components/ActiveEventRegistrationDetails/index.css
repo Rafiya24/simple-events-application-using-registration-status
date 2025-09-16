@@ -1,0 +1,35 @@
+/* Write your CSS here */
+.rendered-containder {
+  padding: 50px;
+}
+.yet-registation-image {
+  height: 400px;
+  width: 300px;
+}
+.description {
+  font-size: 15px;
+  font-family: roboto;
+  color: #475569;
+}
+.button {
+  background-color: #0967d2;
+  font-size: 15px;
+  color: #ffffff;
+  padding: 5px;
+  border-style: solid;
+  border-width: 0px;
+  border-radius: 10px;
+}
+.registerd-image {
+  height: 100px;
+  width: 100px;
+}
+.bold-description {
+  font-size: 18px;
+  font-family: roboto;
+  color: #323f4b;
+}
+.closed-registation-image {
+  height: 200px;
+  width: 300px;
+}
